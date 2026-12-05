@@ -243,7 +243,7 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 | 2 | **Đặng Phan Anh** ([phanadang886](https://github.com/phanadang886)) | Backend, DevOps | Docker, Replication, Streamlit, Stored Procedures |
 | 3 | **Nguyễn Thế Hệ** ([NguyenHe205](https://github.com/NguyenHe205)) | Database, Benchmarking | Triggers, Views, performance evaluation |
 | 4 | **Nguyễn Quang Huy** ([huynq2006](https://github.com/huynq2006)) | Database | Schema, mock data generation, Indexing |
-| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database, Documentation | Events, LaTeX, slides, diagrams |
+| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database | Events, diagrams |
 | 6 | **Đào Thúy Hiền** ([DaoThuyHien](https://github.com/DaoThuyHien)) | Database, Design | Stored Procedures, diagrams, ERD |
 
 *Members are listed in descending order of contribution.*
@@ -497,7 +497,7 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 | 2 | **Đặng Phan Anh** ([phanadang886](https://github.com/phanadang886)) | Backend, DevOps | Docker, Replication, Streamlit, Stored Procedure |
 | 3 | **Nguyễn Thế Hệ** ([NguyenHe205](https://github.com/NguyenHe205)) | Database, Benchmark | Trigger, View, đánh giá hiệu năng |
 | 4 | **Nguyễn Quang Huy** ([huynq2006](https://github.com/huynq2006)) | Database | Schema, dữ liệu giả lập, Index |
-| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database, Tài liệu | Events, LaTeX, slide, lược đồ |
+| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database | Events, lược đồ |
 | 6 | **Đào Thúy Hiền** ([DaoThuyHien](https://github.com/DaoThuyHien)) | Database, Thiết kế | Stored Procedure, lược đồ, ERD |
 
 *Thứ tự được sắp xếp theo mức độ đóng góp giảm dần.*
