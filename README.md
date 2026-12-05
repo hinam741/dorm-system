@@ -235,7 +235,7 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 ---
 
-# Contributors
+# 3. Contributors
 
 | No. | Full Name | Role | Responsibilities |
 |:---:|---|---|---|
@@ -248,7 +248,7 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 *Members are listed in descending order of contribution.*
 
-# License
+# 4. License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
@@ -489,7 +489,7 @@ docker run --rm -v "${PWD}:/app" -w /app `
 k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 ```
 
-# Contributors
+# 3. Người đóng góp
 
 | STT | Họ và tên | Vai trò | Mảng phụ trách |
 |:---:|---|---|---|
@@ -502,7 +502,7 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 *Thứ tự được sắp xếp theo mức độ đóng góp giảm dần.*
 
-# License
+# 4. Giấy phép
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
