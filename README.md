@@ -235,7 +235,20 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 ---
 
-## License
+# Contributors
+
+| No. | Full Name | Role | Responsibilities |
+|:---:|---|---|---|
+| 1 | **Nguyễn Hải Nam** ([hinam741](https://github.com/hinam741)) | Team Leader, Fullstack | Project management, Schema, Streamlit, system-wide testing |
+| 2 | **Đặng Phan Anh** ([phanadang886](https://github.com/phanadang886)) | Backend, DevOps | Docker, Replication, Streamlit, Stored Procedures |
+| 3 | **Nguyễn Thế Hệ** ([NguyenHe205](https://github.com/NguyenHe205)) | Database, Benchmarking | Triggers, Views, performance evaluation |
+| 4 | **Nguyễn Quang Huy** ([huynq2006](https://github.com/huynq2006)) | Database | Schema, mock data generation, Indexing |
+| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database, Documentation | Events, LaTeX, slides, diagrams |
+| 6 | **Đào Thúy Hiền** ([DaoThuyHien](https://github.com/DaoThuyHien)) | Database, Design | Stored Procedures, diagrams, ERD |
+
+*Members are listed in descending order of contribution.*
+
+# License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
@@ -476,7 +489,20 @@ docker run --rm -v "${PWD}:/app" -w /app `
 k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 ```
 
-## License
+# Contributors
+
+| STT | Họ và tên | Vai trò | Mảng phụ trách |
+|:---:|---|---|---|
+| 1 | **Nguyễn Hải Nam** ([hinam741](https://github.com/hinam741)) | Nhóm trưởng, Fullstack | Quản lý dự án, Schema, Streamlit, kiểm thử toàn hệ thống |
+| 2 | **Đặng Phan Anh** ([phanadang886](https://github.com/phanadang886)) | Backend, DevOps | Docker, Replication, Streamlit, Stored Procedure |
+| 3 | **Nguyễn Thế Hệ** ([NguyenHe205](https://github.com/NguyenHe205)) | Database, Benchmark | Trigger, View, đánh giá hiệu năng |
+| 4 | **Nguyễn Quang Huy** ([huynq2006](https://github.com/huynq2006)) | Database | Schema, dữ liệu giả lập, Index |
+| 5 | **Bùi Thị Hà Thu** ([Hathu211](https://github.com/Hathu211)) | Database, Tài liệu | Events, LaTeX, slide, lược đồ |
+| 6 | **Đào Thúy Hiền** ([DaoThuyHien](https://github.com/DaoThuyHien)) | Database, Thiết kế | Stored Procedure, lược đồ, ERD |
+
+*Thứ tự được sắp xếp theo mức độ đóng góp giảm dần.*
+
+# License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
