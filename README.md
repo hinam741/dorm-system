@@ -1,5 +1,6 @@
 # Dormitory Management System (DBMS Optimization)
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-blue.svg)](https://www.mysql.com/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg)](https://www.docker.com/)
 [![Python](https://img.shields.io/badge/Python-3.9+-yellow.svg)](https://www.python.org/)
@@ -234,6 +235,19 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 ---
 
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+
+Copyright 2026 hinam741 Nguyễn Hải Nam
+Copyright 2026 phanadang886 Đặng Phan Anh
+Copyright 2026 NguyenHe205 Nguyễn Thế Hệ
+Copyright 2026 huynq2006 Nguyễn Quang Huy
+Copyright 2026 Hathu211 Bùi Thị Hà Thu
+Copyright 2026 DaoThuyHien Đào Thúy Hiền
+
+See the [NOTICE](NOTICE) file for attribution details.
+
 # 1. Tổng quan dự án (Vietnamese)
 Dự án này tập trung vào việc xây dựng và tối ưu hóa cơ sở dữ liệu quan hệ cho Hệ thống Quản lý Ký túc xá/Chung cư. Thay vì chỉ dừng lại ở các thao tác truy vấn cơ bản, hệ thống ứng dụng các kỹ thuật CSDL nâng cao để giải quyết bài toán thực tế về tranh chấp dữ liệu, tự động hóa chốt công nợ và chịu tải cao.
 
@@ -459,3 +473,16 @@ docker run --rm -v "${PWD}:/app" -w /app `
 -e SLAVE_DB="root:123456@tcp(host.docker.internal:13307)/dormitory_management" `
 k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 ```
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+
+Copyright 2026 hinam741 Nguyễn Hải Nam
+Copyright 2026 phanadang886 Đặng Phan Anh
+Copyright 2026 NguyenHe205 Nguyễn Thế Hệ
+Copyright 2026 huynq2006 Nguyễn Quang Huy
+Copyright 2026 Hathu211 Bùi Thị Hà Thu
+Copyright 2026 DaoThuyHien Đào Thúy Hiền
+
+See the [NOTICE](NOTICE) file for attribution details.
