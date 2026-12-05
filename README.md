@@ -239,12 +239,14 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
+```bash
 Copyright 2026 hinam741 Nguyễn Hải Nam
 Copyright 2026 phanadang886 Đặng Phan Anh
 Copyright 2026 NguyenHe205 Nguyễn Thế Hệ
 Copyright 2026 huynq2006 Nguyễn Quang Huy
 Copyright 2026 Hathu211 Bùi Thị Hà Thu
 Copyright 2026 DaoThuyHien Đào Thúy Hiền
+```
 
 See the [NOTICE](NOTICE) file for attribution details.
 
@@ -478,11 +480,13 @@ k6-sql run --out csv=results/raw_metrics.csv scripts/benchmark.js
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
+```bash
 Copyright 2026 hinam741 Nguyễn Hải Nam
 Copyright 2026 phanadang886 Đặng Phan Anh
 Copyright 2026 NguyenHe205 Nguyễn Thế Hệ
 Copyright 2026 huynq2006 Nguyễn Quang Huy
 Copyright 2026 Hathu211 Bùi Thị Hà Thu
 Copyright 2026 DaoThuyHien Đào Thúy Hiền
+```
 
 See the [NOTICE](NOTICE) file for attribution details.
